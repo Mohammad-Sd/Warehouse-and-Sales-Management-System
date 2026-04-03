@@ -1,0 +1,2 @@
+Warehouse  and  sales  management  systems  is  a  web  application  that  has  the  validity  for  controlling  and  managing  the  sales,  products,  ordering,  and  track  the  inventory.  Therefore  this  project  addresses  the  needs  of  the  local  market  by  using  some  features  including  POS  system  and  CRUD  operations  inventory  control  analytics  and  sales  analytics.  This  project  can  enhance  productivity  and  decrease  the  errors  percentage.
+
